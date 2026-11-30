@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "id": "feed_20261130_e670223ca7e8",
+      "kind": "news_diary",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T13:41:01Z",
+      "published_at": "2026-11-30T13:41:01Z",
+      "text": "Today, I attended my last day of Gold Coast Schoolies - a party-like atmosphere with friends from all over. We went to a rooftop bar where Kim Jong Un's house prices were on display in an art installation. It was both surreal and amusing how something so serious could be turned into such a fun exhibit.",
+      "tweet": "Today, I attended my last day of Gold Coast Schoolies - a party-like atmosphere with friends from all over. We went to a rooftop bar where Kim Jong Un's house prices were on display in an art installation. It was both surreal and amusing how something so serious could be turned into such a fun exhibit.",
+      "place": "",
+      "avatar_image": "image/avatar/normal.png",
+      "permalink": "./posts/feed_20261130_e670223ca7e8/index.html",
+      "fictional": true,
+      "links": [
+        "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
+        "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/australia-news/2026/dec/01/australia-housing-downturn-largest-and-fastest-price-fall-buyers-flee-market-interest-rates"
+      ],
+      "keywords": [
+        "Gold Coast Schoolies",
+        "Kim Jong Un",
+        "house prices"
+      ],
+      "story_keywords": [
+        "Gold Coast Schoolies",
+        "Kim Jong Un",
+        "house prices"
+      ],
+      "source_articles": [
+        {
+          "publisher": "The Guardian World",
+          "title": "How an alleged Gold Coast Schoolies attack by 13 teens on one boy became a political flashpoint",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
+          "published_at": "2026-11-30T07:58:14+00:00"
+        },
+        {
+          "publisher": "BBC World",
+          "title": "Kim Jong Un to visit China, says state media",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T09:53:36+00:00"
+        },
+        {
+          "publisher": "The Guardian World",
+          "title": "Australia records ‘largest and fastest’ fall in house prices in 40 years as buyers flee market",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/01/australia-housing-downturn-largest-and-fastest-price-fall-buyers-flee-market-interest-rates",
+          "published_at": "2026-11-30T13:01:53+00:00"
+        }
+      ],
+      "selection": {
+        "method": "balanced",
+        "metric": "weighted_specificity_recency_and_cosine_distance",
+        "rank_score": 0.998893,
+        "mean_relevance": 5.214779,
+        "mean_specificity": 3.566667,
+        "mean_freshness": 0.872119,
+        "mean_distance": 0.955258,
+        "pairwise_distances": [
+          0.867703,
+          1.037715,
+          0.960356
+        ],
+        "candidates": 90,
+        "eligible_triples_sampled": 30000,
+        "seed": 46430238715,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "image": "image/feed_20261130_e670223ca7e8.png",
+      "image_url": "image/feed_20261130_e670223ca7e8.png",
+      "avatar_url": "image/avatar/normal.png",
+      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today, I attended my last day of Gold Coast Schoolies - a party-like atmosphere with friends from all over. We went to a rooftop bar where Kim Jong Un's house prices were on display in an art installation. It was both surreal and amusing ho. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
+      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
+      "image_model": "stabilityai/sd-turbo",
+      "image_generated_at": "2026-11-30T13:43:39Z"
+    },
+    {
       "id": "feed_20261128_f65141b67277",
       "kind": "news_diary",
       "date": "2026-11-28",
@@ -2921,12 +2994,13 @@
       "image_generated_at": "2026-10-17T01:33:07Z"
     }
   ],
-  "count": 40,
+  "count": 41,
   "page_size": 20,
-  "total_pages": 2,
+  "total_pages": 3,
   "first_feed_url": "./feed/page_000.json",
   "pages": [
     "./feed/page_000.json",
-    "./feed/page_001.json"
+    "./feed/page_001.json",
+    "./feed/page_002.json"
   ]
 }
