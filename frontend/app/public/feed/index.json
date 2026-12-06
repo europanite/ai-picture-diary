@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "id": "feed_20261206_a2fc87dd5dbf",
+      "kind": "news_diary",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06T11:55:59Z",
+      "published_at": "2026-12-06T11:55:59Z",
+      "text": "Today, as I wandered through the labyrinthine paths of Palacio del Capricho, I stumbled upon a peculiar sight—a tunnel leading into the heart of the palace. Intrigued, I followed it deeper until I found myself in an underground chamber where Robert Jenrick was meticulously documenting his explorations. The space was dimly lit by flickering candles, casting eerie shadows that danced across the walls and ceiling. It felt like entering a secret world unknown to most, filled with mysteries waiting to be discovered.",
+      "tweet": "Today, as I wandered through the labyrinthine paths of Palacio del Capricho, I stumbled upon a peculiar sight—a tunnel leading into the heart of the palace. Intrigued, I followed it deeper until I found myself in an underground chamber where Robert Jenrick was meticulously documenting his explorations. The space was dimly lit by flickering candles, casting eerie shadows that danced across the walls and ceiling. It felt like entering a secret world unknown to most, filled with mysteries waiting to be discovered.",
+      "place": "",
+      "avatar_image": "image/avatar/normal.png",
+      "permalink": "./posts/feed_20261206_a2fc87dd5dbf/index.html",
+      "fictional": true,
+      "links": [
+        "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+        "https://www.theguardian.com/politics/2026/dec/06/banning-meghan-from-uk-is-not-reform-policy-says-robert-jenrick",
+        "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+      ],
+      "keywords": [
+        "Palacio del Capricho",
+        "Robert Jenrick",
+        "Chinese traffic tunnel"
+      ],
+      "story_keywords": [
+        "Palacio del Capricho",
+        "Robert Jenrick",
+        "tunnel"
+      ],
+      "source_articles": [
+        {
+          "publisher": "The Guardian World",
+          "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+          "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+          "published_at": "2026-12-06T09:00:50+00:00"
+        },
+        {
+          "publisher": "The Guardian World",
+          "title": "Banning Meghan from UK is not Reform policy, says Robert Jenrick",
+          "url": "https://www.theguardian.com/politics/2026/dec/06/banning-meghan-from-uk-is-not-reform-policy-says-robert-jenrick",
+          "published_at": "2026-12-06T10:50:32+00:00"
+        },
+        {
+          "publisher": "NPR News",
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+          "published_at": "2026-12-06T09:20:25+00:00"
+        }
+      ],
+      "selection": {
+        "method": "balanced",
+        "metric": "weighted_specificity_recency_and_cosine_distance",
+        "rank_score": 0.998933,
+        "mean_relevance": 5.248717,
+        "mean_specificity": 3.566667,
+        "mean_freshness": 0.913372,
+        "mean_distance": 0.944932,
+        "pairwise_distances": [
+          0.900371,
+          0.991193,
+          0.943232
+        ],
+        "candidates": 90,
+        "eligible_triples_sampled": 30000,
+        "seed": 47646085410,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "image": "image/feed_20261206_a2fc87dd5dbf.png",
+      "image_url": "image/feed_20261206_a2fc87dd5dbf.png",
+      "avatar_url": "image/avatar/normal.png",
+      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today, as I wandered through the labyrinthine paths of Palacio del Capricho, I stumbled upon a peculiar sight—a tunnel leading into the heart of the palace. Intrigued, I followed it deeper until I found myself in an underground chamber wher. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
+      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
+      "image_model": "stabilityai/sd-turbo",
+      "image_generated_at": "2026-12-06T11:58:34Z"
+    },
+    {
       "id": "feed_20261130_e670223ca7e8",
       "kind": "news_diary",
       "date": "2026-11-30",
@@ -2994,7 +3067,7 @@
       "image_generated_at": "2026-10-17T01:33:07Z"
     }
   ],
-  "count": 41,
+  "count": 42,
   "page_size": 20,
   "total_pages": 3,
   "first_feed_url": "./feed/page_000.json",
