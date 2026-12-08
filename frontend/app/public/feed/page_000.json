@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "id": "feed_20261208_ceebff3c8b5b",
+      "kind": "news_diary",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08T14:27:20Z",
+      "published_at": "2026-12-08T14:27:20Z",
+      "text": "Today, at the Kennedy Center Honors ceremony, Frehiwot Gesese, a pioneering astronomer and engineer, was celebrated for her groundbreaking work on the Roman Space Telescope. Her innovative solutions to technical challenges have propelled space exploration forward. I felt inspired by her dedication and passion during her acceptance speech, which emphasized the importance of collaboration and curiosity in our quest for knowledge beyond Earth's atmosphere.",
+      "tweet": "Today, at the Kennedy Center Honors ceremony, Frehiwot Gesese, a pioneering astronomer and engineer, was celebrated for her groundbreaking work on the Roman Space Telescope. Her innovative solutions to technical challenges have propelled space exploration forward. I felt inspired by her dedication and passion during her acceptance speech, which emphasized the importance of collaboration and curiosity in our quest for knowledge beyond Earth's atmosphere.",
+      "place": "",
+      "avatar_image": "image/avatar/normal.png",
+      "permalink": "./posts/feed_20261208_ceebff3c8b5b/index.html",
+      "fictional": true,
+      "links": [
+        "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+        "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+        "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+      ],
+      "keywords": [
+        "Kennedy Center Honors",
+        "Frehiwot Gesese",
+        "Roman Space Telescope"
+      ],
+      "story_keywords": [
+        "Kennedy Center Honors",
+        "Frehiwot Gesese",
+        "Roman Space Telescope"
+      ],
+      "source_articles": [
+        {
+          "publisher": "NPR News",
+          "title": "Trump celebrates Kennedy Center Honors that was moved across town",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+          "published_at": "2026-12-08T08:04:48+00:00"
+        },
+        {
+          "publisher": "BBC World",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T11:15:45+00:00"
+        },
+        {
+          "publisher": "NPR News",
+          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+          "published_at": "2026-12-07T21:57:52+00:00"
+        }
+      ],
+      "selection": {
+        "method": "balanced",
+        "metric": "weighted_specificity_recency_and_cosine_distance",
+        "rank_score": 0.995922,
+        "mean_relevance": 5.349913,
+        "mean_specificity": 3.8,
+        "mean_freshness": 0.715316,
+        "mean_distance": 0.930632,
+        "pairwise_distances": [
+          0.94591,
+          0.979443,
+          0.866541
+        ],
+        "candidates": 90,
+        "eligible_triples_sampled": 30000,
+        "seed": 48080790426,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "image": "image/feed_20261208_ceebff3c8b5b.png",
+      "image_url": "image/feed_20261208_ceebff3c8b5b.png",
+      "avatar_url": "image/avatar/normal.png",
+      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today, at the Kennedy Center Honors ceremony, Frehiwot Gesese, a pioneering astronomer and engineer, was celebrated for her groundbreaking work on the Roman Space Telescope. Her innovative solutions to technical challenges have propelled sp. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
+      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
+      "image_model": "stabilityai/sd-turbo",
+      "image_generated_at": "2026-12-08T14:30:15Z"
+    },
+    {
       "id": "feed_20261206_a2fc87dd5dbf",
       "kind": "news_diary",
       "date": "2026-12-06",
@@ -1386,85 +1459,12 @@
       "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
       "image_model": "stabilityai/sd-turbo",
       "image_generated_at": "2026-11-10T22:48:38Z"
-    },
-    {
-      "id": "feed_20261109_8c9b34002452",
-      "kind": "news_diary",
-      "date": "2026-11-09",
-      "created_at": "2026-11-09T11:33:07Z",
-      "published_at": "2026-11-09T11:33:07Z",
-      "text": "Today, I spent hours poring over Supreme Court decisions for clues about Medicaid reform. Jim Chalmers' advocacy on the matter caught my attention, so I decided to learn more about his role and how it might influence the court's rulings.",
-      "tweet": "Today, I spent hours poring over Supreme Court decisions for clues about Medicaid reform. Jim Chalmers' advocacy on the matter caught my attention, so I decided to learn more about his role and how it might influence the court's rulings.",
-      "place": "",
-      "avatar_image": "image/avatar/normal.png",
-      "permalink": "./posts/feed_20261109_8c9b34002452/index.html",
-      "fictional": true,
-      "links": [
-        "https://www.npr.org/2026/11/09/nx-s1-6013575/supreme-court-federal-law-enforcement-prison-rights",
-        "https://www.theguardian.com/uk-news/2026/nov/09/stop-undermining-treasurer-jim-chalmers-environment-minister-urges-colleagues",
-        "https://www.npr.org/2026/11/09/nx-s1-6032732/trump-medicaid-health-nebraska-work-insurance"
-      ],
-      "keywords": [
-        "Supreme Court",
-        "Jim Chalmers",
-        "Medicaid work rules"
-      ],
-      "story_keywords": [
-        "Supreme Court",
-        "Jim Chalmers",
-        "Medicaid"
-      ],
-      "source_articles": [
-        {
-          "publisher": "NPR News",
-          "title": "Supreme Court weighs effort to shield federal law enforcement as ICE complaints rise",
-          "url": "https://www.npr.org/2026/11/09/nx-s1-6013575/supreme-court-federal-law-enforcement-prison-rights",
-          "published_at": "2026-11-09T10:00:00+00:00"
-        },
-        {
-          "publisher": "The Guardian World",
-          "title": "Stop undermining Jim Chalmers, environment minister urges Labor colleagues",
-          "url": "https://www.theguardian.com/uk-news/2026/nov/09/stop-undermining-treasurer-jim-chalmers-environment-minister-urges-colleagues",
-          "published_at": "2026-11-09T05:47:49+00:00"
-        },
-        {
-          "publisher": "NPR News",
-          "title": "Nebraska rushed Medicaid work rules. Then a cancer patient was told he'd lost coverage",
-          "url": "https://www.npr.org/2026/11/09/nx-s1-6032732/trump-medicaid-health-nebraska-work-insurance",
-          "published_at": "2026-11-09T10:00:00+00:00"
-        }
-      ],
-      "selection": {
-        "method": "balanced",
-        "metric": "weighted_specificity_recency_and_cosine_distance",
-        "rank_score": 0.994641,
-        "mean_relevance": 5.212344,
-        "mean_specificity": 3.466667,
-        "mean_freshness": 0.887619,
-        "mean_distance": 0.924546,
-        "pairwise_distances": [
-          0.802101,
-          1.038856,
-          0.932681
-        ],
-        "candidates": 90,
-        "eligible_triples_sampled": 30000,
-        "seed": 42609410748,
-        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
-      },
-      "image": "image/feed_20261109_8c9b34002452.png",
-      "image_url": "image/feed_20261109_8c9b34002452.png",
-      "avatar_url": "image/avatar/normal.png",
-      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today, I spent hours poring over Supreme Court decisions for clues about Medicaid reform. Jim Chalmers' advocacy on the matter caught my attention, so I decided to learn more about his role and how it might influence the court's rulings.. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
-      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
-      "image_model": "stabilityai/sd-turbo",
-      "image_generated_at": "2026-11-09T11:35:45Z"
     }
   ],
   "count": 20,
   "page": 0,
   "page_size": 20,
-  "total_items": 42,
+  "total_items": 43,
   "total_pages": 3,
   "next_feed_url": "./feed/page_001.json"
 }
