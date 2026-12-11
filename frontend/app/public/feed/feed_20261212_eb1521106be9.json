@@ -1,0 +1,78 @@
+{
+  "updated_at": "2026-12-11T19:33:45Z",
+  "items": [
+    {
+      "id": "feed_20261212_eb1521106be9",
+      "kind": "news_diary",
+      "date": "2026-12-12",
+      "created_at": "2026-12-11T19:33:45Z",
+      "published_at": "2026-12-11T19:33:45Z",
+      "text": "Today, I visited Guggenheim Abu Dhabi to admire its striking architecture. It's a surreal place, yet I couldn't shake off thoughts of William the Conqueror leading his troops across England centuries ago. This morning, I overheard two strangers discussing false identities at a café near my studio. Their conversation was intriguing and made me consider how many people might be living under assumed names out there.",
+      "tweet": "Today, I visited Guggenheim Abu Dhabi to admire its striking architecture. It's a surreal place, yet I couldn't shake off thoughts of William the Conqueror leading his troops across England centuries ago. This morning, I overheard two strangers discussing false identities at a café near my studio. Their conversation was intriguing and made me consider how many people might be living under assumed names out there.",
+      "place": "",
+      "avatar_image": "image/avatar/normal.png",
+      "permalink": "./?post=feed_20261212_eb1521106be9",
+      "fictional": true,
+      "links": [
+        "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+        "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+        "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors"
+      ],
+      "keywords": [
+        "Guggenheim Abu Dhabi",
+        "William the Conqueror",
+        "false identities"
+      ],
+      "story_keywords": [
+        "Guggenheim Abu Dhabi",
+        "William the Conqueror",
+        "false identities"
+      ],
+      "source_articles": [
+        {
+          "publisher": "NPR News",
+          "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+          "published_at": "2026-12-11T18:26:52+00:00"
+        },
+        {
+          "publisher": "The Guardian World",
+          "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+          "published_at": "2026-12-11T17:51:37+00:00"
+        },
+        {
+          "publisher": "The Guardian World",
+          "title": "Fraudster jailed after using false identities to avoid paying creditors nearly £3m",
+          "url": "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
+          "published_at": "2026-12-11T18:56:54+00:00"
+        }
+      ],
+      "selection": {
+        "method": "balanced",
+        "metric": "weighted_specificity_recency_and_cosine_distance",
+        "rank_score": 0.996606,
+        "mean_relevance": 5.376942,
+        "mean_specificity": 3.566667,
+        "mean_freshness": 0.953931,
+        "mean_distance": 0.933879,
+        "pairwise_distances": [
+          0.972257,
+          0.894622,
+          0.934757
+        ],
+        "candidates": 90,
+        "eligible_triples_sampled": 30000,
+        "seed": 48858895175,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "image": "image/feed_20261212_eb1521106be9.png",
+      "image_url": "image/feed_20261212_eb1521106be9.png",
+      "avatar_url": "image/avatar/normal.png",
+      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today, I visited Guggenheim Abu Dhabi to admire its striking architecture. It's a surreal place, yet I couldn't shake off thoughts of William the Conqueror leading his troops across England centuries ago. This morning, I overheard two stran. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
+      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
+      "image_model": "stabilityai/sd-turbo",
+      "image_generated_at": "2026-12-11T19:36:03Z"
+    }
+  ]
+}
