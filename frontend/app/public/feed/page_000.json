@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "id": "feed_20261214_ef374941b39a",
+      "kind": "news_diary",
+      "date": "2026-12-14",
+      "created_at": "2026-12-13T17:42:10Z",
+      "published_at": "2026-12-13T17:42:10Z",
+      "text": "Today, I woke up in my cozy apartment overlooking a bustling city. A quick glance at the news showed that the Bank of England was cutting interest rates again. Majors from various industries were attending an informal meet-up about climate change initiatives. But what caught my eye was a story about Central African Republic's attempts to stabilize their economy amidst ongoing conflicts and corruption scandals. It felt like life continued in different corners of the world, even as I sipped coffee and pondered over tomorrow’s adventures.",
+      "tweet": "Today, I woke up in my cozy apartment overlooking a bustling city. A quick glance at the news showed that the Bank of England was cutting interest rates again. Majors from various industries were attending an informal meet-up about climate change initiatives. But what caught my eye was a story about Central African Republic's attempts to stabilize their economy amidst ongoing conflicts and corruption scandals. It felt like life continued in different corners of the world, even as I sipped coffee and pondered over tomorrow’s adventures.",
+      "place": "",
+      "avatar_image": "image/avatar/normal.png",
+      "permalink": "./posts/feed_20261214_ef374941b39a/index.html",
+      "fictional": true,
+      "links": [
+        "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+        "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+      ],
+      "keywords": [
+        "Bank of England",
+        "TV actor Lee Majors",
+        "Central African Republic"
+      ],
+      "story_keywords": [
+        "Bank of England",
+        "Majors",
+        "Central African Republic"
+      ],
+      "source_articles": [
+        {
+          "publisher": "The Guardian World",
+          "title": "Bank of England expected to raise interest rates for second month in row",
+          "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+          "published_at": "2026-12-13T15:00:07+00:00"
+        },
+        {
+          "publisher": "BBC World",
+          "title": "TV actor Lee Majors dies aged 87",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T16:43:12+00:00"
+        },
+        {
+          "publisher": "BBC World",
+          "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T04:13:21+00:00"
+        }
+      ],
+      "selection": {
+        "method": "balanced",
+        "metric": "weighted_specificity_recency_and_cosine_distance",
+        "rank_score": 0.99402,
+        "mean_relevance": 5.246617,
+        "mean_specificity": 3.616667,
+        "mean_freshness": 0.808383,
+        "mean_distance": 0.921595,
+        "pairwise_distances": [
+          0.971677,
+          0.96026,
+          0.832847
+        ],
+        "candidates": 90,
+        "eligible_triples_sampled": 30000,
+        "seed": 49141677300,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "image": "image/feed_20261214_ef374941b39a.png",
+      "image_url": "image/feed_20261214_ef374941b39a.png",
+      "avatar_url": "image/avatar/normal.png",
+      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today, I woke up in my cozy apartment overlooking a bustling city. A quick glance at the news showed that the Bank of England was cutting interest rates again. Majors from various industries were attending an informal meet-up about climate . Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
+      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
+      "image_model": "stabilityai/sd-turbo",
+      "image_generated_at": "2026-12-13T17:44:42Z"
+    },
+    {
       "id": "feed_20261212_eb1521106be9",
       "kind": "news_diary",
       "date": "2026-12-12",
@@ -1386,85 +1459,12 @@
       "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
       "image_model": "stabilityai/sd-turbo",
       "image_generated_at": "2026-11-13T11:03:50Z"
-    },
-    {
-      "id": "feed_20261112_d555e7c8f1ec",
-      "kind": "news_diary",
-      "date": "2026-11-12",
-      "created_at": "2026-11-12T11:56:53Z",
-      "published_at": "2026-11-12T11:56:53Z",
-      "text": "Today in New York, I met with Jensen Huang from Nvidia. He showed me their new AI chip that can do fewer calculations while maintaining performance. It's like magic to see such advancements, and it leaves room for more creativity and less reliance on processing power.",
-      "tweet": "Today in New York, I met with Jensen Huang from Nvidia. He showed me their new AI chip that can do fewer calculations while maintaining performance. It's like magic to see such advancements, and it leaves room for more creativity and less reliance on processing power.",
-      "place": "",
-      "avatar_image": "image/avatar/normal.png",
-      "permalink": "./posts/feed_20261112_d555e7c8f1ec/index.html",
-      "fictional": true,
-      "links": [
-        "https://www.bbc.co.uk/news/articles/c8zx964glvwxo?at_medium=RSS&at_campaign=rss",
-        "https://www.theguardian.com/technology/live/2026/nov/12/nvidia-ceo-jensen-huang-affairs-share-price-plunges-live-latest",
-        "https://www.theguardian.com/politics/live/2026/nov/12/milburn-review-neets-young-people-welfare-work-latest-news-updates"
-      ],
-      "keywords": [
-        "New York",
-        "Jensen Huang",
-        "fewer welfare benefits"
-      ],
-      "story_keywords": [
-        "New York",
-        "Jensen Huang",
-        "fewer"
-      ],
-      "source_articles": [
-        {
-          "publisher": "BBC World",
-          "title": "New York building collapse kills at least four people",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx964glvwxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-12T11:48:14+00:00"
-        },
-        {
-          "publisher": "The Guardian World",
-          "title": "Nvidia board reportedly meets to decide CEO Jensen Huang’s future as chip giant’s share price plunges – follow live",
-          "url": "https://www.theguardian.com/technology/live/2026/nov/12/nvidia-ceo-jensen-huang-affairs-share-price-plunges-live-latest",
-          "published_at": "2026-11-12T11:25:49+00:00"
-        },
-        {
-          "publisher": "The Guardian World",
-          "title": "Young people should get fewer welfare benefits, according to Milburn review on the workforce – UK politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/nov/12/milburn-review-neets-young-people-welfare-work-latest-news-updates",
-          "published_at": "2026-11-12T11:35:02+00:00"
-        }
-      ],
-      "selection": {
-        "method": "balanced",
-        "metric": "weighted_specificity_recency_and_cosine_distance",
-        "rank_score": 0.99543,
-        "mean_relevance": 5.201901,
-        "mean_specificity": 3.416667,
-        "mean_freshness": 0.986188,
-        "mean_distance": 0.97171,
-        "pairwise_distances": [
-          0.953983,
-          0.984363,
-          0.976784
-        ],
-        "candidates": 90,
-        "eligible_triples_sampled": 30000,
-        "seed": 43213017689,
-        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
-      },
-      "image": "image/feed_20261112_d555e7c8f1ec.png",
-      "image_url": "image/feed_20261112_d555e7c8f1ec.png",
-      "avatar_url": "image/avatar/normal.png",
-      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today in New York, I met with Jensen Huang from Nvidia. He showed me their new AI chip that can do fewer calculations while maintaining performance. It's like magic to see such advancements, and it leaves room for more creativity and less r. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
-      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
-      "image_model": "stabilityai/sd-turbo",
-      "image_generated_at": "2026-11-12T11:59:08Z"
     }
   ],
   "count": 20,
   "page": 0,
   "page_size": 20,
-  "total_items": 45,
+  "total_items": 46,
   "total_pages": 3,
   "next_feed_url": "./feed/page_001.json"
 }
