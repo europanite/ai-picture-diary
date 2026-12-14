@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "id": "feed_20261215_29cea0c9252f",
+      "kind": "news_diary",
+      "date": "2026-12-15",
+      "created_at": "2026-12-14T19:14:34Z",
+      "published_at": "2026-12-14T19:14:34Z",
+      "text": "Today, I received an intriguing invitation from my colleague Lisa Cook at South East Water to participate in a covert neutron testing experiment. Despite initial skepticism about the safety protocols, her enthusiasm and assurance that all precautions were in place won me over. The air was thick with anticipation as we boarded a private jet bound for Antarctica, ready for a journey into the unknown.",
+      "tweet": "Today, I received an intriguing invitation from my colleague Lisa Cook at South East Water to participate in a covert neutron testing experiment. Despite initial skepticism about the safety protocols, her enthusiasm and assurance that all precautions were in place won me over. The air was thick with anticipation as we boarded a private jet bound for Antarctica, ready for a journey into the unknown.",
+      "place": "",
+      "avatar_image": "image/avatar/normal.png",
+      "permalink": "./posts/feed_20261215_29cea0c9252f/index.html",
+      "fictional": true,
+      "links": [
+        "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+        "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+        "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors"
+      ],
+      "keywords": [
+        "South East Water",
+        "Lisa Cook",
+        "Cosmic ray neutron sensors"
+      ],
+      "story_keywords": [
+        "South East Water",
+        "Lisa Cook",
+        "neutron"
+      ],
+      "source_articles": [
+        {
+          "publisher": "The Guardian World",
+          "title": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
+          "url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+          "published_at": "2026-12-14T18:50:08+00:00"
+        },
+        {
+          "publisher": "The Guardian World",
+          "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+          "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+          "published_at": "2026-12-14T17:21:14+00:00"
+        },
+        {
+          "publisher": "NPR News",
+          "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+          "published_at": "2026-12-14T14:33:06+00:00"
+        }
+      ],
+      "selection": {
+        "method": "balanced",
+        "metric": "weighted_specificity_recency_and_cosine_distance",
+        "rank_score": 0.999341,
+        "mean_relevance": 5.247108,
+        "mean_specificity": 3.516667,
+        "mean_freshness": 0.910402,
+        "mean_distance": 0.95313,
+        "pairwise_distances": [
+          0.876377,
+          1.008192,
+          0.974821
+        ],
+        "candidates": 90,
+        "eligible_triples_sampled": 30000,
+        "seed": 49369318076,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "image": "image/feed_20261215_29cea0c9252f.png",
+      "image_url": "image/feed_20261215_29cea0c9252f.png",
+      "avatar_url": "image/avatar/normal.png",
+      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today, I received an intriguing invitation from my colleague Lisa Cook at South East Water to participate in a covert neutron testing experiment. Despite initial skepticism about the safety protocols, her enthusiasm and assurance that all p. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
+      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
+      "image_model": "stabilityai/sd-turbo",
+      "image_generated_at": "2026-12-14T19:16:47Z"
+    },
+    {
       "id": "feed_20261214_ef374941b39a",
       "kind": "news_diary",
       "date": "2026-12-14",
@@ -3359,7 +3432,7 @@
       "image_generated_at": "2026-10-17T01:33:07Z"
     }
   ],
-  "count": 46,
+  "count": 47,
   "page_size": 20,
   "total_pages": 3,
   "first_feed_url": "./feed/page_000.json",
