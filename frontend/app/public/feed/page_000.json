@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "id": "feed_20261219_630ab7c04d4f",
+      "kind": "news_diary",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19T09:15:46Z",
+      "published_at": "2026-12-19T09:15:46Z",
+      "text": "Today, I sat down with Rob Manfred to discuss the Israeli-Palestinian conflict. Liang Jie Cai joined us from his office in Palestine, sharing insights on recent peace initiatives. It was a fascinating conversation, moving between geopolitics and personal stories of those affected by this ongoing strife.",
+      "tweet": "Today, I sat down with Rob Manfred to discuss the Israeli-Palestinian conflict. Liang Jie Cai joined us from his office in Palestine, sharing insights on recent peace initiatives. It was a fascinating conversation, moving between geopolitics and personal stories of those affected by this ongoing strife.",
+      "place": "",
+      "avatar_image": "image/avatar/normal.png",
+      "permalink": "./posts/feed_20261219_630ab7c04d4f/index.html",
+      "fictional": true,
+      "links": [
+        "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+        "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening"
+      ],
+      "keywords": [
+        "Rob Manfred",
+        "Liang Jie Cai",
+        "Palestine Action film screening"
+      ],
+      "story_keywords": [
+        "Rob Manfred",
+        "Liang Jie Cai",
+        "Palestine"
+      ],
+      "source_articles": [
+        {
+          "publisher": "NPR News",
+          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+          "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+          "published_at": "2026-12-19T07:29:05+00:00"
+        },
+        {
+          "publisher": "BBC World",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T19:55:02+00:00"
+        },
+        {
+          "publisher": "The Guardian World",
+          "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
+          "published_at": "2026-12-19T08:25:03+00:00"
+        }
+      ],
+      "selection": {
+        "method": "balanced",
+        "metric": "weighted_specificity_recency_and_cosine_distance",
+        "rank_score": 0.995726,
+        "mean_relevance": 5.20518,
+        "mean_specificity": 3.566667,
+        "mean_freshness": 0.822933,
+        "mean_distance": 0.929696,
+        "pairwise_distances": [
+          0.931534,
+          0.89663,
+          0.960925
+        ],
+        "candidates": 90,
+        "eligible_triples_sampled": 30000,
+        "seed": 50469233044,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "image": "image/feed_20261219_630ab7c04d4f.png",
+      "image_url": "image/feed_20261219_630ab7c04d4f.png",
+      "avatar_url": "image/avatar/normal.png",
+      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today, I sat down with Rob Manfred to discuss the Israeli-Palestinian conflict. Liang Jie Cai joined us from his office in Palestine, sharing insights on recent peace initiatives. It was a fascinating conversation, moving between geopolitic. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
+      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
+      "image_model": "stabilityai/sd-turbo",
+      "image_generated_at": "2026-12-19T09:18:46Z"
+    },
+    {
       "id": "feed_20261217_bcd0328ef99e",
       "kind": "news_diary",
       "date": "2026-12-17",
@@ -1386,85 +1459,12 @@
       "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
       "image_model": "stabilityai/sd-turbo",
       "image_generated_at": "2026-11-17T11:56:53Z"
-    },
-    {
-      "id": "feed_20261116_662801038f62",
-      "kind": "news_diary",
-      "date": "2026-11-16",
-      "created_at": "2026-11-16T11:18:29Z",
-      "published_at": "2026-11-16T11:18:29Z",
-      "text": "Today I woke up to find my room covered in debris from a tornado that hit last night. It was surreal to think about the chaos outside while listening to Russell Brand's latest episode of The Student Podcast Challenge, which aired this morning. The podcast felt like an oasis amidst the destruction around me.",
-      "tweet": "Today I woke up to find my room covered in debris from a tornado that hit last night. It was surreal to think about the chaos outside while listening to Russell Brand's latest episode of The Student Podcast Challenge, which aired this morning. The podcast felt like an oasis amidst the destruction around me.",
-      "place": "",
-      "avatar_image": "image/avatar/normal.png",
-      "permalink": "./posts/feed_20261116_662801038f62/index.html",
-      "fictional": true,
-      "links": [
-        "https://www.npr.org/2026/11/16/nx-s1-6028826/student-podcast-challenge-2027-information-deadline",
-        "https://www.theguardian.com/politics/live/2026/nov/16/ed-miliband-russell-brand-andy-burnham-brexit-eu-milburn-review-young-people-employment-uk-politics-latest-news",
-        "https://www.theguardian.com/environment/2026/nov/16/delaware-hit-by-rare-november-tornado"
-      ],
-      "keywords": [
-        "Student Podcast Challenge",
-        "Russell Brand",
-        "rare November tornado"
-      ],
-      "story_keywords": [
-        "Student Podcast Challenge",
-        "Russell Brand",
-        "tornado"
-      ],
-      "source_articles": [
-        {
-          "publisher": "NPR News",
-          "title": "NPR's Student Podcast Challenge is back for 2027",
-          "url": "https://www.npr.org/2026/11/16/nx-s1-6028826/student-podcast-challenge-2027-information-deadline",
-          "published_at": "2026-11-16T10:00:00+00:00"
-        },
-        {
-          "publisher": "The Guardian World",
-          "title": "Miliband defends 2015 interview with Russell Brand, saying he was ‘taking him on’ not endorsing him – UK politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/nov/16/ed-miliband-russell-brand-andy-burnham-brexit-eu-milburn-review-young-people-employment-uk-politics-latest-news",
-          "published_at": "2026-11-16T11:00:34+00:00"
-        },
-        {
-          "publisher": "The Guardian World",
-          "title": "Delaware hit by rare November tornado",
-          "url": "https://www.theguardian.com/environment/2026/nov/16/delaware-hit-by-rare-november-tornado",
-          "published_at": "2026-11-16T09:27:06+00:00"
-        }
-      ],
-      "selection": {
-        "method": "balanced",
-        "metric": "weighted_specificity_recency_and_cosine_distance",
-        "rank_score": 0.994869,
-        "mean_relevance": 5.319284,
-        "mean_specificity": 3.566667,
-        "mean_freshness": 0.953712,
-        "mean_distance": 0.925629,
-        "pairwise_distances": [
-          0.910474,
-          0.9495,
-          0.916913
-        ],
-        "candidates": 90,
-        "eligible_triples_sampled": 30000,
-        "seed": 43856082543,
-        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
-      },
-      "image": "image/feed_20261116_662801038f62.png",
-      "image_url": "image/feed_20261116_662801038f62.png",
-      "avatar_url": "image/avatar/normal.png",
-      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today I woke up to find my room covered in debris from a tornado that hit last night. It was surreal to think about the chaos outside while listening to Russell Brand's latest episode of The Student Podcast Challenge, which aired this morni. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
-      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
-      "image_model": "stabilityai/sd-turbo",
-      "image_generated_at": "2026-11-16T11:20:42Z"
     }
   ],
   "count": 20,
   "page": 0,
   "page_size": 20,
-  "total_items": 48,
+  "total_items": 49,
   "total_pages": 3,
   "next_feed_url": "./feed/page_001.json"
 }
