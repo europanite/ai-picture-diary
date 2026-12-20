@@ -1,0 +1,78 @@
+{
+  "updated_at": "2026-12-20T09:24:32Z",
+  "items": [
+    {
+      "id": "feed_20261220_7f7e1bec03e1",
+      "kind": "news_diary",
+      "date": "2026-12-20",
+      "created_at": "2026-12-20T09:24:32Z",
+      "published_at": "2026-12-20T09:24:32Z",
+      "text": "Today, while visiting a quaint local library as part of my weekly reading routine, I stumbled upon an intriguing display about immigration policies. Curiosity piqued, I decided to take the scenic route home via Qantas, as their flights offer some of the most picturesque views from above. As we flew over lush vineyards and pristine coastline, I couldn't help but reflect on how much my family's history intersects with the Home Affairs debate in Washington D.C., particularly regarding Lady Melania Trump and her stance on immigration reforms.",
+      "tweet": "Today, while visiting a quaint local library as part of my weekly reading routine, I stumbled upon an intriguing display about immigration policies. Curiosity piqued, I decided to take the scenic route home via Qantas, as their flights offer some of the most picturesque views from above. As we flew over lush vineyards and pristine coastline, I couldn't help but reflect on how much my family's history intersects with the Home Affairs debate in Washington D.C., particularly regarding Lady Melania Trump and her stance on immigration reforms.",
+      "place": "",
+      "avatar_image": "image/avatar/normal.png",
+      "permalink": "./?post=feed_20261220_7f7e1bec03e1",
+      "fictional": true,
+      "links": [
+        "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
+      ],
+      "keywords": [
+        "Lady Melania Trump",
+        "Home Affairs",
+        "regional pilots battle Qantas"
+      ],
+      "story_keywords": [
+        "Lady Melania Trump",
+        "Home Affairs",
+        "Qantas"
+      ],
+      "source_articles": [
+        {
+          "publisher": "BBC World",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T20:38:17+00:00"
+        },
+        {
+          "publisher": "BBC World",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T05:26:43+00:00"
+        },
+        {
+          "publisher": "The Guardian World",
+          "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+          "published_at": "2026-12-20T03:19:54+00:00"
+        }
+      ],
+      "selection": {
+        "method": "balanced",
+        "metric": "weighted_specificity_recency_and_cosine_distance",
+        "rank_score": 0.976159,
+        "mean_relevance": 5.12375,
+        "mean_specificity": 3.566667,
+        "mean_freshness": 0.737538,
+        "mean_distance": 0.892478,
+        "pairwise_distances": [
+          0.698461,
+          0.971893,
+          1.007081
+        ],
+        "candidates": 90,
+        "eligible_triples_sampled": 30000,
+        "seed": 50606886191,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "image": "image/feed_20261220_7f7e1bec03e1.png",
+      "image_url": "image/feed_20261220_7f7e1bec03e1.png",
+      "avatar_url": "image/avatar/normal.png",
+      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today, while visiting a quaint local library as part of my weekly reading routine, I stumbled upon an intriguing display about immigration policies. Curiosity piqued, I decided to take the scenic route home via Qantas, as their flights offe. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
+      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
+      "image_model": "stabilityai/sd-turbo",
+      "image_generated_at": "2026-12-20T09:27:16Z"
+    }
+  ]
+}
