@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "id": "feed_20261222_85585ef933ec",
+      "kind": "news_diary",
+      "date": "2026-12-22",
+      "created_at": "2026-12-22T10:14:37Z",
+      "published_at": "2026-12-22T10:14:37Z",
+      "text": "Today was a sunny day in Brisbane, where I decided to take a walk through the Royal Mail depot. It felt like stepping into an entirely different world—paper tubes and boxes everywhere, each one carrying potential treasure as it makes its journey across the land. Afterward, I met with Dr. Patel at Queensland Health HQ for some crucial export data discussions. The day was filled with fascinating stories about how health services are evolving to meet new challenges, all while Royal Mail continued to ship everything from letters to medical supplies around the globe.",
+      "tweet": "Today was a sunny day in Brisbane, where I decided to take a walk through the Royal Mail depot. It felt like stepping into an entirely different world—paper tubes and boxes everywhere, each one carrying potential treasure as it makes its journey across the land. Afterward, I met with Dr. Patel at Queensland Health HQ for some crucial export data discussions. The day was filled with fascinating stories about how health services are evolving to meet new challenges, all while Royal Mail continued to ship everything from letters to medical supplies around the globe.",
+      "place": "",
+      "avatar_image": "image/avatar/normal.png",
+      "permalink": "./posts/feed_20261222_85585ef933ec/index.html",
+      "fictional": true,
+      "links": [
+        "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+        "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "keywords": [
+        "Royal Mail",
+        "Queensland Health",
+        "AI chip export restrictions"
+      ],
+      "story_keywords": [
+        "Royal Mail",
+        "Queensland Health",
+        "export"
+      ],
+      "source_articles": [
+        {
+          "publisher": "The Guardian World",
+          "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+          "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+          "published_at": "2026-12-22T09:00:03+00:00"
+        },
+        {
+          "publisher": "The Guardian World",
+          "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+          "published_at": "2026-12-22T07:12:12+00:00"
+        },
+        {
+          "publisher": "BBC World",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T06:54:51+00:00"
+        }
+      ],
+      "selection": {
+        "method": "balanced",
+        "metric": "weighted_specificity_recency_and_cosine_distance",
+        "rank_score": 0.994167,
+        "mean_relevance": 5.206075,
+        "mean_specificity": 3.466667,
+        "mean_freshness": 0.900816,
+        "mean_distance": 0.977709,
+        "pairwise_distances": [
+          0.838702,
+          1.087073,
+          1.007352
+        ],
+        "candidates": 90,
+        "eligible_triples_sampled": 30000,
+        "seed": 51030656644,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "image": "image/feed_20261222_85585ef933ec.png",
+      "image_url": "image/feed_20261222_85585ef933ec.png",
+      "avatar_url": "image/avatar/normal.png",
+      "image_prompt": "Hand-painted gouache and watercolor storybook illustration of a fictional diary scene: Today was a sunny day in Brisbane, where I decided to take a walk through the Royal Mail depot. It felt like stepping into an entirely different world—paper tubes and boxes everywhere, each one carrying potential treasure as it makes its jo. Dreamlike, visually coherent composition, symbolic rather than documentary, no recognizable real people., plain illustration only, no readable text, no letters, no captions, no speech bubbles, no signs, no posters, no labels, no handwriting",
+      "image_negative": "photorealistic, low quality, blurry, underexposed, too dark, text, letters, words, captions, speech bubbles, dialogue balloons, signs, posters, labels, handwriting, watermark, logo",
+      "image_model": "stabilityai/sd-turbo",
+      "image_generated_at": "2026-12-22T10:16:49Z"
+    },
+    {
       "id": "feed_20261220_7f7e1bec03e1",
       "kind": "news_diary",
       "date": "2026-12-20",
@@ -3651,7 +3724,7 @@
       "image_generated_at": "2026-10-17T01:33:07Z"
     }
   ],
-  "count": 50,
+  "count": 51,
   "page_size": 20,
   "total_pages": 3,
   "first_feed_url": "./feed/page_000.json",
